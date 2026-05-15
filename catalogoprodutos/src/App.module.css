@@ -1,0 +1,46 @@
+.container_span {
+    display: flex;
+    height: 10vh;
+    justify-content: center;
+    font-size: 100px;
+    text-decoration: underline;
+    color: darkgreen;
+}
+
+.container_P {
+    height: 70vh;
+    display: flex;
+}
+
+.container_F {
+    height: 15vh;
+    display: flex;
+}
+
+.container_produto {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    width: 600px;
+    max-height: 500px;
+    justify-content: space-between;
+    margin: auto;
+    padding: 1rem;
+    overflow: auto;
+    overflow-x: hidden;
+    gap: 1rem;
+    border: 2px dashed green;
+    border-radius: 8px;
+}
+
+.container_produto::-webkit-scrollbar {
+    display: none;
+}
+
+.container_form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+

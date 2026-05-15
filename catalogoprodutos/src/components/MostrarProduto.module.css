@@ -1,0 +1,9 @@
+.container_item_produto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid green;
+    border-radius: 8px;
+    padding: 0.5rem;
+}
